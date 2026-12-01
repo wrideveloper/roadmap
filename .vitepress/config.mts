@@ -13,7 +13,8 @@ export default defineConfig({
   lastUpdated: true,
   // Keep unreleased cybersecurity chapters out of published pages and search.
   srcExclude: [
-    "miniclass/cyber/penetration-testing/minggu-0[6-9]-*.md",
+    "miniclass/cyber/penetration-testing/minggu-06-web-application-pentesting-basics.md",
+    "miniclass/cyber/penetration-testing/minggu-0[7-9]-*.md",
     "miniclass/cyber/penetration-testing/minggu-10-*.md",
   ],
   head: [['link', { rel: 'icon', href: '/assets/wri-logo.png' }]],

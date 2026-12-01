@@ -31,7 +31,7 @@ Seluruh pembahasan di roadmap ini ditujukan hanya untuk lingkungan belajar yang 
 
 ## Halaman Materi
 
-Saat ini Chapter 1–5 telah tersedia. Materi Chapter 6–10 akan dipublikasikan secara bertahap.
+Saat ini Chapter 1–6 telah tersedia. Materi Chapter 7–10 akan dipublikasikan secara bertahap.
 
 | Chapter | Halaman                                                                                                                                               |
 | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -40,6 +40,7 @@ Saat ini Chapter 1–5 telah tersedia. Materi Chapter 6–10 akan dipublikasikan
 | 3       | [Active Reconnaissance dan Network Scanning](/miniclass/cyber/penetration-testing/minggu-03-active-reconnaissance-dan-network-scanning)               |
 | 4       | [Attack-Surface Mapping dan Service Enumeration](/miniclass/cyber/penetration-testing/attack-surface-mapping-dan-service-enumeration)                 |
 | 5       | [Web Requests, Burp Repeater, and Content Discovery](/miniclass/cyber/penetration-testing/minggu-05-web-requests-burp-repeater-and-content-discovery) |
+| 6       | [Vulnerability Analysis and Manual Validation](/miniclass/cyber/penetration-testing/minggu-06-vulnerability-analysis-and-manual-validation)           |
 
 ## Halaman Pendukung
 
