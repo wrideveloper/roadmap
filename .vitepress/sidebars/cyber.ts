@@ -42,6 +42,10 @@ export default [
         text: "Chapter 5: Web Requests, Burp Repeater, and Content Discovery",
         link: "/miniclass/cyber/penetration-testing/minggu-05-web-requests-burp-repeater-and-content-discovery",
       },
+      {
+        text: "Chapter 6: Vulnerability Analysis and Manual Validation",
+        link: "/miniclass/cyber/penetration-testing/minggu-06-vulnerability-analysis-and-manual-validation",
+      },
     ],
   },
 ];
